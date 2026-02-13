@@ -45,7 +45,7 @@ namespace domain.Common
             return result;
         }
 
-        public static Result Merge(params Result[] results)
+        public static Result Merge(IEnumerable<object> enumerable, params Result[] results)
         {
             var mergedResukt = Success();
             foreach (var result in results)
@@ -55,6 +55,10 @@ namespace domain.Common
             return mergedResukt;
         }
 
+        internal object ToArray()
+        {
+            throw new NotImplementedException();
+        }
     }
 
     public class Result<T>

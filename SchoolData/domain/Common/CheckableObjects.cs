@@ -10,7 +10,7 @@ namespace domain.Common
     {
          public static Result CheckRules (params IBusinessRule[] rules) 
         {
-            return Result.Merge(rules.Select(r => r.Check().ToArray());
+            return Result.Merge(rules.Select(r => r.Check().ToArray()));
         }
     }
 }

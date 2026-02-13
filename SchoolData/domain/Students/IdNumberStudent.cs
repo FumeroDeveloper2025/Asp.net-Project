@@ -4,16 +4,16 @@ using System.Numerics;
 
 namespace domain.Students
 {
-    public class IdNumber : ValueObject
+    public class IdNumberStudent : IdNumber
     {
-        public string Id { get; private set; } = string.Empty;
+       
 
-        public IdNumber(string id)
+        public IdNumberStudent (string id) : base(id)
         {
-            Id = id;
         }
 
-        public int GetAge()
+
+        public override int Get()
         {
             // Tomamos los primeros 6 dígitos
             string fechaStr = Id.Substring(0, 6);

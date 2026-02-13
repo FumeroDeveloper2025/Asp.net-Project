@@ -8,7 +8,7 @@ namespace domain.Students
 
         public string LastNames { get; private set; } = string.Empty;
 
-        public IdNumber Id { get; private set; } = new IdNumber(string.Empty);
+        public IdNumberStudent Id { get; private set; } = new IdNumberStudent(string.Empty);
 
         public int ScholarYear { get; private set; }
 

@@ -6,4 +6,9 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="Teacher\BusinessRules\" />
+    <Folder Include="Teacher\Errors\" />
+  </ItemGroup>
+
 </Project>
