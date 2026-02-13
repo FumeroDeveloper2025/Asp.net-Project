@@ -2,7 +2,7 @@
 
 namespace domain.Common
 {
-    public abstract class Entity
+    public abstract class Entity:CheckableObjects
     {
         public Guid Id { get; }
         protected Entity() { }
